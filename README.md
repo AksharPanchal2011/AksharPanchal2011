@@ -2,7 +2,7 @@
 
 # Akshar Panchal
 
-I build robots, games, 3D-printed gadgets and Android apps. I'm also learning C++.
+I build robots, games, 3D-printed gadgets and Android apps, and I write. I'm also learning C++.
 
 <img src="olympus.svg" width="100%" alt="OLYMPUS, a black and gold car robot, driving down a lane at night">
 
@@ -31,6 +31,14 @@ A story-driven pixel-art adventure for the browser and Android, made without a g
 **TypeScript · Canvas · WebGL**
 
 <img src="king-play.gif" width="100%" alt="Gameplay from The King Who Stole the Sun">
+
+<img src="on-justice.webp" width="100%" alt="On Justice. A marble philosopher sits deep in thought while questions from the book fade in and out.">
+
+### On Justice
+
+What is justice? My first book starts with four starving sailors in a lifeboat and ends with who should own the wealth AI creates.
+
+**Philosophy · 9 chapters**
 
 <!-- GAME:START -->
 
