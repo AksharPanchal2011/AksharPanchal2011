@@ -1,0 +1,39 @@
+name: Rock paper scissors
+on:
+  push:
+    branches: [main]
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: game
+jobs:
+  play:
+    if: github.event_name == 'push' || startsWith(github.event.issue.title, 'rps|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Play
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          PLAYER: ${{ github.event.issue.user.login }}
+        run: python3 game.py
+      - name: Save
+        run: |
+          git config user.name "robot-hand"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if [ -f score.json ]; then git add score.json; fi
+          git diff --cached --quiet || (git commit -m "Robot hand update" && git pull --rebase && git push)
+      - name: Reply
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          if [ -f reply.txt ]; then gh issue comment "$NUM" --body-file reply.txt; fi
+          gh issue close "$NUM"

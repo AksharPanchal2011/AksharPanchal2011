@@ -1,16 +1,49 @@
-## Hi there 👋
+<img src="hero.svg" width="100%" alt="Hi, I'm Akshar. A small six-legged robot walks across GitHub squares and spells AKSHAR.">
 
-<!--
-**AksharPanchal2011/AksharPanchal2011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Akshar Panchal
 
-Here are some ideas to get you started:
+I build robots, games, 3D-printed gadgets and Android apps. I'm also learning C++.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="olympus.svg" width="100%" alt="OLYMPUS, a black and gold car robot, driving down a lane at night">
+
+### [OLYMPUS](https://github.com/AksharPanchal2011/Olympus-Autonomous-car)
+
+A 20 cm self-driving car that finds its lane with a single camera. Designed, 3D printed, wired and coded with Team Olympus for Robofest Gujarat 6.0.
+
+**Raspberry Pi 5 · ESP32 · Python**
+
+<img src="king.jpg" width="100%" alt="The King Who Stole the Sun: a black sun with a glowing ring over dark mountains">
+
+### The King Who Stole the Sun
+
+Every morning, the Sun came up. Then one morning, it didn't.
+
+A story-driven pixel-art adventure for the browser and Android, made without a game engine.
+
+**TypeScript · Canvas · WebGL**
+
+<img src="king-play.gif" width="100%" alt="Gameplay from The King Who Stole the Sun">
+
+<!-- GAME:START -->
+
+<img src="hand.svg" width="100%" alt="Robot hand switching between rock, paper and scissors">
+
+### Play rock, paper, scissors
+
+<a href="https://github.com/AksharPanchal2011/AksharPanchal2011/issues/new?title=rps%7Crock&body=Just+press+the+green+button.+My+robot+hand+will+reply+in+about+a+minute."><img src="button-rock.svg" width="30%" alt="Rock"></a>
+<a href="https://github.com/AksharPanchal2011/AksharPanchal2011/issues/new?title=rps%7Cpaper&body=Just+press+the+green+button.+My+robot+hand+will+reply+in+about+a+minute."><img src="button-paper.svg" width="30%" alt="Paper"></a>
+<a href="https://github.com/AksharPanchal2011/AksharPanchal2011/issues/new?title=rps%7Cscissors&body=Just+press+the+green+button.+My+robot+hand+will+reply+in+about+a+minute."><img src="button-scissors.svg" width="30%" alt="Scissors"></a>
+
+No games yet. Be the first to play.
+<!-- GAME:END -->
+
+### On my workbench
+
+| Project | What it is | Status |
+|---|---|---|
+| **Robot hand** | 3D-printed hand that plays rock, paper, scissors | Building |
+| **PDF viewer** | Ad-free PDF app for Android tablets, with a black background | First version made |
+| **Frozen water reactor** | Makes falling water drops look like they float | Building |
+| **Hexapod** | Six-legged walking robot | Planned |
+
+<img src="water.svg" width="100%" alt="Thanks for stopping by. Water drops float in a glowing tube.">
