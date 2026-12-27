@@ -12,7 +12,7 @@ A 20 cm self-driving car that finds its lane with a single camera. Designed, 3D 
 
 **Raspberry Pi 5 · ESP32 · Python**
 
-<a href="https://github.com/AksharPanchal2011/FocusOS"><img src="focusos.svg" width="100%" alt="FocusOS. Your phone, on your side. A snowy valley at night with a warm cabin."></a>
+<a href="https://github.com/AksharPanchal2011/FocusOS"><img src="focusos.webp" width="100%" alt="FocusOS. Your phone, on your side. The name rises behind snowy peaks at night."></a>
 
 ### [FocusOS](https://github.com/AksharPanchal2011/FocusOS)
 
