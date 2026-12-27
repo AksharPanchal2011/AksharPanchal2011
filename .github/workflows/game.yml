@@ -1,4 +1,4 @@
-name: Rock paper scissors
+name: Stars and rock paper scissors
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ concurrency:
   group: game
 jobs:
   play:
-    if: github.event_name == 'push' || startsWith(github.event.issue.title, 'rps|')
+    if: github.event_name == 'push' || startsWith(github.event.issue.title, 'rps|') || startsWith(github.event.issue.title, 'star|')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -26,8 +26,8 @@ jobs:
         run: |
           git config user.name "robot-hand"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          if [ -f score.json ]; then git add score.json; fi
+          git add README.md stars.svg score.svg
+          if [ -f score.json ]; then git add score.json stars.json; fi
           git diff --cached --quiet || (git commit -m "Robot hand update" && git pull --rebase && git push)
       - name: Reply
         if: github.event_name == 'issues'
