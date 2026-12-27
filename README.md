@@ -12,6 +12,14 @@ A 20 cm self-driving car that finds its lane with a single camera. Designed, 3D 
 
 **Raspberry Pi 5 · ESP32 · Python**
 
+<a href="https://github.com/AksharPanchal2011/FocusOS"><img src="focusos.svg" width="100%" alt="FocusOS. Your phone, on your side. A snowy valley at night with a warm cabin."></a>
+
+### [FocusOS](https://github.com/AksharPanchal2011/FocusOS)
+
+An Android home screen, study planner and app blocker, built for Class 10 me.
+
+**Kotlin · Jetpack Compose**
+
 <img src="king.jpg" width="100%" alt="The King Who Stole the Sun: a black sun with a glowing ring over dark mountains">
 
 ### The King Who Stole the Sun
