@@ -32,9 +32,9 @@ A story-driven pixel-art adventure for the browser and Android, made without a g
 
 <img src="king-play.gif" width="100%" alt="Gameplay from The King Who Stole the Sun">
 
-<a href="https://store.pothi.com/book/akshar-panchal-justice/"><img src="on-justice.webp" width="100%" alt="On Justice. A marble philosopher sits deep in thought while questions from the book fade in and out."></a>
+<a href="https://github.com/AksharPanchal2011/On-Justice"><img src="on-justice.webp" width="100%" alt="On Justice. A marble philosopher sits deep in thought while questions from the book fade in and out."></a>
 
-### [On Justice](https://store.pothi.com/book/akshar-panchal-justice/)
+### [On Justice](https://github.com/AksharPanchal2011/On-Justice)
 
 What is justice? My first book starts with four starving sailors in a lifeboat and ends with who should own the wealth AI creates.
 
@@ -42,7 +42,7 @@ What is justice? My first book starts with four starving sailors in a lifeboat a
 
 <a href="https://store.pothi.com/book/akshar-panchal-justice/"><img src="button-book.svg" height="44" alt="Buy the paperback"></a>
 
-Printed on demand by Pothi. Ships within India.
+[Read the first chapter free](https://github.com/AksharPanchal2011/On-Justice/blob/main/On-Justice-Chapter-1.pdf). The paperback is printed on demand by Pothi and ships within India.
 
 <!-- GAME:START -->
 
